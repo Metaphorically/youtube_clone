@@ -1,0 +1,203 @@
+.header{
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    position: fixed; 
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+
+    background-color: white;
+    border-bottom-width: 1px;
+    border-bottom-style:solid;
+    border-bottom-color: rgb(255, 255, 255);
+
+}
+.left-corner{
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+.hamburger-menu{
+    height: 24px;
+    margin-left: 15px;
+    margin-right: 24px;
+}
+.YouTube-logo{
+    height: 22px;
+}
+.middle-corner{
+    margin-left: 70px;
+    margin-right: 40px;
+    max-width: 700px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+.search-bar{
+    flex: 1;
+    height: 42px;
+    padding-left: 15px;
+    font-size: 18px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(192, 192, 192);
+    border-top-left-radius: 24px;
+    border-bottom-left-radius: 24px;
+    box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+    width: 0;
+}
+.search-bar::placeholder{
+    font-family: Roboto, Arial;
+    font-size: 18px;
+}
+.sbarr{
+    height: 25px;
+}
+.searchb{
+    height: 46px;
+    width: 66px;
+    background-color: rgb(240, 240, 240);
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(192, 192, 192);
+    margin-left: -1px;
+    margin-right: 10px;
+    border-top-right-radius: 24px;
+    border-bottom-right-radius: 24px;
+    
+}
+.Boke, .team, .nott{
+
+   background-color: rgb(255, 255, 255);
+   border: none;
+}
+.searchb, .voicev, .Boke, .team, .nott{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+.voicev{
+    height: 46px;
+    width: 46px;
+    border-radius: 26px;
+    border: none;
+    background-color: rgb(240, 240, 240);
+}
+.vbarr{
+    height: 26px;
+}
+.right-corner{
+    width: 200px;
+    margin-right: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+.uploadr{
+    height: 24px;
+}
+.groupv{
+    height: 24px;
+}
+.bellr{
+    height: 26px;
+}
+
+.noticont{
+  position: relative;
+
+}
+
+.notiscont{
+    position: absolute;    
+    top: -2px;
+    right: -5px;
+    background-color: rgb(200, 0, 0);
+    color: white;
+    font-family: Roboto, Arial;
+    font-size: 11px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    border-radius: 10px;
+  }
+
+.yprofile{
+    height: 35px;
+    width: 35px;
+    border-radius: 20px;
+}
+
+.suggest{    
+
+    border: none;
+    color: black;
+    font-weight: 500;
+    font-family: Roboto, Arial;
+    font-size: 15px;
+    border-radius: 8px;
+    background-color: rgb(240, 240, 240); 
+    margin-left: 10px;  
+    height: 36px;
+    word-spacing: inherit;
+    max-width: 1280px;
+    padding: 10px;  
+    cursor: pointer;
+ }                                                                                                                               
+.ctrl{   
+    margin-top: -120px;
+    margin-bottom: 30px;
+    margin-left: -10px;
+    display: flex;
+    position: fixed;
+    justify-content: space-between; 
+    background-color: white;
+
+
+    border-top-width: 50px;
+    border-top-color: rgb(255, 255, 255);
+    border-top-style: solid;
+
+    border-right-width:20px;
+    border-right-color: rgb(255, 255, 255);
+    border-right-style: solid;
+
+    border-bottom-width: 10px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(255, 255, 255);
+    
+}
+
+
+.searchb .tooltip, .voicev .tooltip, .Boke .tooltip,.team .tooltip, .nott .tooltip{
+    position: absolute;
+    background-color: gray;
+    color:white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 8px;
+    padding-right: 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    bottom: -55px;
+    opacity: 0;
+    transition: opacity 0.15s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+.searchb:hover .tooltip, .voicev:hover .tooltip, 
+.Boke:hover .tooltip,.team:hover .tooltip, .nott:hover .tooltip{
+    opacity: 1;
+}
+
+
